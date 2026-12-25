@@ -1,8 +1,8 @@
-<img src="img/capa.png" alt="Kleber Vieira. Sites sob medida para pequenos negócios." width="100%">
+<img src="img/capa.png" alt="Kleber Vieira. Sites sob medida para pequenos e médios negócios." width="100%">
 
 # Olá, eu sou Kleber Vieira 👋
 
-Eu crio **sites sob medida para pequenos negócios**: desenhados do zero, rápidos no celular e preparados para o Google.
+Eu crio **sites sob medida para pequenos e médios negócios**: desenhados do zero, rápidos no celular e preparados para o Google.
 
 **[Falar comigo pelo WhatsApp](https://wa.me/5585992346600)**
 
